@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0035-search-insert-position) |
 | [0045-jump-game-ii](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0045-jump-game-ii) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/0205-isomorphic-strings) |
 | [1657-determine-if-two-strings-are-close](https://github.com/swastikchoudhary7000301-cmyk/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
